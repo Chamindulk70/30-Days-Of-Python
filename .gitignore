@@ -16,6 +16,7 @@ flask_project/venv/include/
 flask_project/ven/lib
 numpy.ipynb
 .ipynb_checkpoints
-.vscode/
 *~
 test.py
+config.bat
+node_modules
